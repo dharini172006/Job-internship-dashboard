@@ -1,0 +1,7 @@
+{
+  "name": "AI Career Intelligence & Job Discovery Platform",
+  "description": "Intelligent career decision-support platform with continuous job matching, skill gap analysis, salary vs happiness prediction, AI interview simulator, and voice-first accessibility.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
